@@ -16,7 +16,36 @@
   border-radius: 0.65rem;
   margin: 0 0 0.9rem;
   padding: 0.75rem 0.9rem;
-  top: -28px;
+  position: static;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.deck-options .preset-header .compact-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.deck-options .preset-header .field-copy,
+.deck-options .preset-header [data-preset-name] {
+  grid-column: 1 / -1;
+}
+
+.deck-options .preset-header :is(input, select, .field-copy) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.deck-options .preset-header select {
+  width: 100%;
+  text-overflow: ellipsis;
+}
+
+.deck-options .apply-exam-preset {
+  max-width: 100%;
+  margin-block: 0.5rem;
 }
 
 .deck-options .anki-option-grid {
