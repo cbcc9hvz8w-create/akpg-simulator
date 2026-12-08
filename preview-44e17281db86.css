@@ -264,3 +264,23 @@
 .review-flag-button[data-anki-flag="5"] { color: #d6539d; }
 .review-flag-button[data-anki-flag="6"] { color: #24a6b8; }
 .review-flag-button[data-anki-flag="7"] { color: #8057c8; }
+
+#card-image-dialog[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+#card-image-dialog .image-viewer-toolbar {
+  position: relative;
+}
+
+#card-image-dialog .image-viewer-toolbar .close-button {
+  touch-action: manipulation;
+}
+
+#card-image-dialog .image-viewer-canvas {
+  height: auto;
+  min-height: 0;
+  padding-top: 12px;
+  overscroll-behavior: contain;
+}
