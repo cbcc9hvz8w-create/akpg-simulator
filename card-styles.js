@@ -47,3 +47,25 @@ img,svg,video{display:block;max-width:100%;height:auto;max-height:62vh;object-fi
   body[data-apkg-scale-pending="true"]{visibility:hidden!important}
   `;
 }
+
+// Constrain the card content while leaving the outer study viewport full-width.
+export const examColumnStyles = `
+  body.apkg-qb-card {
+    --apkg-exam-column-width: 880px;
+  }
+
+  body.apkg-qb-card :is(#apkg-card-question, #apkg-card-answer) {
+    max-width: var(--apkg-exam-column-width) !important;
+    margin-inline: auto !important;
+  }
+
+  body.apkg-qb-card:not([data-apkg-face]) {
+    padding-inline: max(clamp(16px, 3vw, 40px), calc((100% - var(--apkg-exam-column-width)) / 2)) !important;
+  }
+
+  body.apkg-qb-card :is(.question-main, .answer_wrapper, .correct_rate_info, .selection_rates_info, .desc, .basic) {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-inline: auto !important;
+  }
+`;

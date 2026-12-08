@@ -1,4 +1,4 @@
-import { cardStyles } from './card-styles.js';
+import { cardStyles, examColumnStyles } from './card-styles.js';
 
 const THEMES = {
   light: {
@@ -50,7 +50,8 @@ export function renderCardDocument({
   const displayScale = Number.isFinite(scale) ? Math.min(2, Math.max(0.5, scale)) : 1;
   const classes = ['card', `card${cardNumber}`, 'mobile', 'ipad'];
   if (dark) classes.push('nightMode');
-  if (isExamCard(`${question}${answer ?? ''}`)) classes.push('apkg-qb-card');
+  const exam = isExamCard(`${question}${answer ?? ''}`);
+  if (exam) classes.push('apkg-qb-card');
 
   const hasAnswer = answer !== undefined;
   const body = hasAnswer
@@ -63,7 +64,7 @@ export function renderCardDocument({
 <html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${CARD_CSP}">
-<style>${cardStyles(palette, css)}</style></head><body class="${classes.join(' ')}" data-apkg-scale="${displayScale}"${face}${pendingScale}>${body}</body></html>`;
+<style>${cardStyles(palette, css)}${exam ? examColumnStyles : ''}</style></head><body class="${classes.join(' ')}" data-apkg-scale="${displayScale}"${face}${pendingScale}>${body}</body></html>`;
 }
 
 export function revealCardAnswer(frame) {

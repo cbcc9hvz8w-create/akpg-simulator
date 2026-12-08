@@ -251,3 +251,8 @@
   text-decoration-thickness: 2px;
   text-underline-offset: 0.2em;
 }
+
+.study-controls .grade-grid .grade-button .grade-interval {
+  display: block;
+  margin: 2px 0 0;
+}
