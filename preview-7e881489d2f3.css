@@ -245,3 +245,9 @@
 .deck-options [data-anki-order-options][hidden] {
   display: none;
 }
+
+.question-counts [aria-current="true"] {
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
