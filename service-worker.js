@@ -1,4 +1,4 @@
-const APP_VERSION = "v3.4.161"; // build:version
+const APP_VERSION = "v3.4.162"; // build:version
 // Keep this cache namespace separate from the preserved Anki Sprint v9.13 PWA.
 const CACHE_PREFIX = "apkg-simulator-shell-";
 const CACHE_NAME = `${CACHE_PREFIX}${APP_VERSION}`;
@@ -8,7 +8,7 @@ const PRECACHE = [
   "./assets/apple-touch-icon-C3GtdD9x.png",
   "./assets/icon-gTp1paoi.svg",
   "./assets/index-DGDfNutm.css",
-  "./assets/index-refactored-855e038f52b6.js",
+  "./assets/index-refactored-3097622faf2a.js",
   "./assets/manifest-IbKlyEAR.webmanifest",
   "./assets/sql-wasm-UFUCzYNW.wasm",
   "./icons/apple-touch-icon.png",
@@ -22,12 +22,10 @@ const PRECACHE = [
   "./licenses/sql.js-LICENSE.txt",
   "./licenses/zip.js-BSD-3-Clause.txt",
   "./manifest.webmanifest",
-  "./practice-37d418a3cbbd.js",
-  "./practice-storage-80378596a764.js",
+  "./subdeck-navigation-c55fb3d5497f.js",
   "./cloze-1e694fdeb47a.js",
   "./image-occlusion-cecd0e7fa051.js",
-  "./preview-9da8b3b2095e.js",
-  "./preview-389fe3d2c56d.css",
+  "./preview-2523840f88c7.css",
   "./card-document.js",
   "./card-styles.js",
 ]; // build:precache

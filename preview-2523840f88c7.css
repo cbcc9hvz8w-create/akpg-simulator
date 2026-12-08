@@ -1,0 +1,56 @@
+.subdeck-tree-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-width: 0;
+}
+
+.subdeck-tree-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.25rem;
+}
+
+@media (min-width: 1121px) {
+  .study-controls,
+  .study-controls.sprint-active,
+  .study-controls.answer-visible,
+  .study-controls.answer-visible.sprint-active {
+    --study-footer-side: 300px;
+    grid-template-columns: minmax(var(--study-footer-side), 1fr) minmax(0, 720px) minmax(var(--study-footer-side), 1fr);
+    grid-template-areas: "left primary right";
+  }
+
+  .study-controls.answer-visible,
+  .study-controls.answer-visible.sprint-active {
+    --study-footer-side: 390px;
+  }
+
+  .study-controls.sprint-active .sprint-timer {
+    grid-area: left;
+    justify-self: end;
+    width: 150px;
+  }
+}
+
+@media not all and (min-width: 1121px) {
+  .study-controls,
+  .study-controls.answer-visible,
+  .study-controls.sprint-active,
+  .study-controls.answer-visible.sprint-active {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "primary primary" "left right";
+    grid-template-rows: auto auto;
+    row-gap: 6px;
+  }
+
+  .study-controls.sprint-active,
+  .study-controls.answer-visible.sprint-active {
+    grid-template-areas: "primary primary" "left right" "sprint sprint";
+    grid-template-rows: auto auto auto;
+  }
+
+  .study-footer-right {
+    flex-wrap: wrap;
+  }
+}
