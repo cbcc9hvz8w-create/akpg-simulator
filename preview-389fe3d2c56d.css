@@ -117,7 +117,29 @@
   visibility: hidden;
 }
 
-@media (max-width: 820px) {
+@media (min-width: 1121px) {
+  .study-controls,
+  .study-controls.sprint-active,
+  .study-controls.answer-visible,
+  .study-controls.answer-visible.sprint-active {
+    --study-footer-side: 300px;
+    grid-template-columns: minmax(var(--study-footer-side), 1fr) minmax(0, 720px) minmax(var(--study-footer-side), 1fr);
+    grid-template-areas: "left primary right";
+  }
+
+  .study-controls.answer-visible,
+  .study-controls.answer-visible.sprint-active {
+    --study-footer-side: 390px;
+  }
+
+  .study-controls.sprint-active .sprint-timer {
+    grid-area: left;
+    justify-self: end;
+    width: 150px;
+  }
+}
+
+@media not all and (min-width: 1121px) {
   .study-controls,
   .study-controls.answer-visible,
   .study-controls.sprint-active,
