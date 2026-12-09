@@ -314,3 +314,20 @@
   padding-top: 12px;
   overscroll-behavior: contain;
 }
+
+.deck-count.deck-count-pair {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.deck-count-pair small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.subdeck-count-pair {
+  white-space: nowrap;
+}
